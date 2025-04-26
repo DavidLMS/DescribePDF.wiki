@@ -1,6 +1,6 @@
 Translated from Spanish by [🌐💬 Aphra](https://github.com/DavidLMS/aphra).
 
-#  - #1
+# Announcement - #1
 
 Published Apr 26, 2025
 
