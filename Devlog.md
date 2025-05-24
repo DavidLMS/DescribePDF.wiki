@@ -20,4 +20,30 @@ Although I've created a version for local execution, if you don't have a compute
 
 I hope you like it! Any suggestions for improvement or recommendations of other applications that are more convenient for this use case are more than welcome.
 
-Source: https://www.linkedin.com/posts/david-romero-santos_describepdf-a-hugging-face-space-by-davidlms-activity-7321815000854020097-zCZs
+Source: [https://www.linkedin.com/posts/david-romero-santos_describepdf-a-hugging-face-space-by-davidlms-activity-7321815000854020097-zCZs](https://www.linkedin.com/posts/david-romero-santos_describepdf-a-hugging-face-space-by-davidlms-activity-7321815000854020097-zCZs
+)
+
+# MCP Server and page selector - #2
+
+Published May 2, 2025
+
+Updates to DescribePDF: MCP Server and Page Selection!
+
+The team behind Gradio keeps adding interesting features. Since last Wednesday, any application can become an MCP server with just a single line of code change or by adding an environment variable. This enables the creation of three-in-one applications:
+- Web interface designed for human users
+- API for other applications
+- MCP for Large Language Models (LLMs)
+
+What is MCP? The Model Context Protocol (MCP) is a standard protocol that allows language models to interact directly with external tools. This means that AI assistants like Claude can understand your application's capabilities and use it as a tool, without the need for additional programming.
+
+For this reason, from now on, DescribePDF will also function as an MCP server, with the version available in the Hugging Face test environment included ([https://huggingface.co/spaces/davidlms/describepdf](https://huggingface.co/spaces/davidlms/describepdf)). In the images, you can see a comparison of an MCP client, Claude's application, before and after connecting it to the DescribePDF's MCP server. As a result, it becomes a utility that autonomous AI agent systems can easily utilize.
+
+![Before using DescribePDF as MCP](https://github.com/user-attachments/assets/bfef4227-6a86-4df0-a7da-dc5b0c144e0b)
+
+![After using DescribePDF as MCP](https://github.com/user-attachments/assets/a6bd2b5a-1187-4382-90ff-ad0e4bbdd6e2)
+
+I thought it would be interesting to take this opportunity to add the option to select only a specific set of PDF pages to process. I believe this will be useful for very long documents or when dealing with mixed documents (containing both text-only pages that can be processed more efficiently through other methods, and pages requiring visual interpretation through AI).
+
+What do you think would be the most interesting next step in the development of DescribePDF?
+
+Source: [https://www.linkedin.com/posts/david-romero-santos_novedades-en-describepdf-servidor-mcp-y-activity-7323971759068590080-NNYd](https://www.linkedin.com/posts/david-romero-santos_novedades-en-describepdf-servidor-mcp-y-activity-7323971759068590080-NNYd)
